@@ -1,0 +1,21 @@
+{
+	"name": "learn-ai-backend",
+	"version": "0.0.0",
+	"main": "index.js",
+	"scripts": {
+		"start": "node index.js",
+		"dev": "nodemon index.js"
+	},
+	"dependencies": {
+		"@google/generative-ai": "^0.24.1",
+		"axios": "^1.11.0",
+		"cheerio": "^1.1.2",
+		"cors": "^2.8.5",
+		"dotenv": "^17.2.1",
+		"express": "^5.1.0",
+		"puppeteer": "^24.17.0"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.0"
+	}
+}
